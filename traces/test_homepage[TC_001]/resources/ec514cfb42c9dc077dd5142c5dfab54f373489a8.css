@@ -1,0 +1,2 @@
+.popup-template .modal { opacity: 0; transition: 250ms; }
+.popup-template .modal.is-open { opacity: 1; transition: 250ms; }

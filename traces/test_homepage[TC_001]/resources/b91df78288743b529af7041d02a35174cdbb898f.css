@@ -1,0 +1,13 @@
+[data-class="wpcf7cf_group"], .wpcf7cf_remove, .wpcf7cf_add { display: none; }
+.wpcf7cf_repeater_sub { margin-bottom: 20px; }
+.wpcf7cf_repeater_controls, .wpcf7cf_step_controls { display: flex; justify-content: space-between; flex-wrap: wrap; margin-top: 20px; }
+.wpcf7cf_multistep .wpcf7cf_step { width: 100%; }
+.wpcf7cf_multistep .wpcf7cf_step .step-title { display: none; }
+.wpcf7cf_multistep .wpcf7cf_steps-dots { display: flex; width: 100%; margin-bottom: 20px; flex-wrap: wrap; }
+.wpcf7cf_multistep .wpcf7cf_steps-dots .dot .step-index { display: inline-block; border-radius: 50%; background: rgb(223, 223, 223); color: rgb(0, 0, 0); width: 40px; height: 40px; line-height: 40px; text-align: center; }
+.wpcf7cf_multistep .wpcf7cf_steps-dots .dot { border-bottom: 5px solid rgb(223, 223, 223); text-align: center; flex: 1 1 0%; padding: 15px; min-width: 120px; }
+.wpcf7cf_multistep .wpcf7cf_steps-dots .dot.completed { border-bottom: 5px solid rgb(51, 51, 51); }
+.wpcf7cf_multistep .wpcf7cf_steps-dots .dot.active { border-bottom: 5px solid rgb(51, 51, 51); font-weight: bold; }
+.wpcf7cf_multistep .wpcf7cf_steps-dots .dot.completed .step-index { background-color: rgb(51, 51, 51); color: rgb(255, 255, 255); }
+.wpcf7cf_multistep .wpcf7cf_steps-dots .dot.active .step-index { background-color: rgb(51, 51, 51); color: rgb(255, 255, 255); }
+.wpcf7cf_step_controls .disabled { pointer-events: none; cursor: default; opacity: 0.5; }
